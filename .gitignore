@@ -1,0 +1,33 @@
+# Бинарники и сборки
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/bin/
+/build/
+/dist/
+
+# Тестовые артефакты
+*.test
+*.out
+coverage.*
+
+# Зависимости (если вендоришь — убери эту строку)
+/vendor/
+
+# Go workspace
+go.work
+go.work.sum
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Локальные конфиги / секреты
+.env
+*.local
